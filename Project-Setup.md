@@ -5,17 +5,17 @@
 * If no project is opened, then
 Select "Projects" and then "Get from VCS"
 
-![New Project from Welcome screen](https://github.com/JanisDzalbe/selenium_java_basic/blob/master/img/setup/new_project_get_from_vcs.png)
+![New Project from Welcome screen](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/new_project_get_from_vcs.png)
 
 * If existing project is opened, then
 Select "File" -> "New" -> "Project from Version Control..."
 
-![New Project from Development screen](https://github.com/JanisDzalbe/selenium_java_basic/blob/master/img/setup/new_project_get_from_vcs_2.png)
+![New Project from Development screen](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/new_project_get_from_vcs_2.png)
 
 3. Set "URL" and "Directory" for the project
-* Use `https://github.com/JanisDzalbe/selenium_java_basic` for "URL"
+* Use `https://github.com/AccTABootcamp/selenium_java_basic` for "URL"
 
-![Creating project from Git repo](https://github.com/JanisDzalbe/selenium_java_basic/blob/master/img/setup/git_project_from_vcs.png)
+![Creating project from Git repo](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/git_project_from_vcs.png)
 
 4. Select "Clone"
 * Select how to open project if asked - "This Window" or "New Window" (presence of this pop-up is controlled by user settings)
@@ -23,11 +23,11 @@ Select "File" -> "New" -> "Project from Version Control..."
 ### Setting up Java and libraries
 1. Select "File" -> "Project Structure..."
 
-![Open Project Structure](https://github.com/JanisDzalbe/selenium_java_basic/blob/master/img/setup/open_project_structure.png)
+![Open Project Structure](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/open_project_structure.png)
 
 2. Set Project SDK to Java 1.8 and Project language level to 8
 
-![Project Structure](https://github.com/JanisDzalbe/selenium_java_basic/blob/master/img/setup/project_structure_java.png)
+![Project Structure](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/project_structure_java.png)
 
 ### Update Webdrivers
 1. Go to [Install browser drivers](https://www.selenium.dev/documentation/webdriver/getting_started/install_drivers/)
