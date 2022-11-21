@@ -14,7 +14,7 @@ Select "File" -> "New" -> "Project from Version Control..."
 
 3. Set "URL" and "Directory" for the project
 * Use `https://github.com/AccTABootcamp/selenium_java_basic` for "URL"
-![Getting project clone link](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/git_project_from_vcs.png)
+![Getting project clone link](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/copy_clone_url.png)
 ![Creating project from Git repo](https://github.com/AccTABootcamp/selenium_java_basic/blob/master/img/setup/git_project_from_vcs.png)
 
 4. Select "Clone"
