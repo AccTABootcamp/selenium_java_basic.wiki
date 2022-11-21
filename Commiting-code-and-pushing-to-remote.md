@@ -14,7 +14,7 @@ Based on guide: [Git add commit push](https://github.com/KristineK/selenium_java
 
 4. Write a commit message and select "Commit"
 
-### Push code
+### Push cod
 
 1. Select "Git" -> "Push..."
 
